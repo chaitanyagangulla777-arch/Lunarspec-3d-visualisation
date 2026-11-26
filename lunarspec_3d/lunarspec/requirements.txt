@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+spectral
+pyvista>=0.43
+vtk
+pyvistaqt
+PySide6          # or PyQt5 (either works through qtpy)
+qtpy
+tifffile         # NASA 4k/8k/16k 16-bit TIFF textures
+pillow

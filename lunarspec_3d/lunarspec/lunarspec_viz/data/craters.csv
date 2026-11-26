@@ -1,0 +1,33 @@
+name,lat,lon,diameter_km,source
+Tycho,-43.30,-11.22,85.29,web-checked
+Copernicus,9.62,-20.08,96.07,web-checked
+Aristarchus,23.73,-47.49,39.99,web-checked
+Plato,51.62,-9.38,100.68,web-checked
+Archimedes,29.72,-3.99,81.04,web-checked
+Clavius,-58.62,-14.73,230.77,web-checked
+Grimaldi,-5.38,-68.36,235.00,web-checked
+Bailly,-66.82,-68.90,300.56,web-checked
+Alphonsus,-13.39,-2.85,110.54,web-checked
+Gassendi,-17.55,-39.96,111.39,web-checked
+Hipparchus,-5.36,4.91,143.95,web-checked
+Theophilus,-11.45,26.28,98.59,web-checked
+Cyrillus,-13.29,24.07,98.09,web-checked
+Descartes,-11.74,15.67,47.73,web-checked
+Fra Mauro,-6.06,-16.97,96.76,web-checked
+Schiller,-51.72,-39.78,179.36,web-checked
+Inghirami,-47.49,-68.95,94.60,web-checked
+Pitatus,-29.88,-13.53,100.63,web-checked
+Regiomontanus,-28.28,-1.09,126.64,web-checked
+Moesting,-0.70,-5.88,24.38,web-checked
+Triesnecker,4.18,3.60,24.97,web-checked
+Posidonius,31.88,29.99,95.06,web-checked
+Kepler,8.12,-38.01,31.0,from-memory-verify
+Eratosthenes,14.47,-11.32,58.0,from-memory-verify
+Langrenus,-8.9,61.0,132.0,from-memory-verify
+Petavius,-25.1,60.4,177.0,from-memory-verify
+Aristoteles,50.2,17.4,87.0,from-memory-verify
+Tsiolkovskiy,-20.4,129.1,185.0,from-memory-verify
+Hertzsprung,2.6,-128.7,591.0,from-memory-verify
+Aitken,-16.8,173.4,135.0,from-memory-verify
+King,5.4,120.5,76.0,from-memory-verify
+Giordano Bruno,35.9,102.8,22.0,from-memory-verify
